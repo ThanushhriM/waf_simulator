@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WAF Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🛡 Web Application Firewall Simulator</h1>
+
+<div class="card">
+    <h2>Request Inspector</h2>
+    <input type="text" id="payload" placeholder="Enter request payload">
+    <button onclick="inspectPayload()">Inspect</button>
+
+    <p id="decision"></p>
+    <p id="alerts"></p>
+</div>
+
+<div class="card">
+    <h2>Traffic Statistics</h2>
+    <p>Allowed: <span id="allowed">0</span></p>
+    <p>Blocked: <span id="blocked">0</span></p>
+</div>
+
+<div class="card">
+    <h2>Attack Logs</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Payload</th>
+                <th>Decision</th>
+                <th>Alerts</th>
+            </tr>
+        </thead>
+        <tbody id="logs"></tbody>
+    </table>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
